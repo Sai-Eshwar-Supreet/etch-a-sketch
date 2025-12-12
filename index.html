@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etch a Sketch</title>
+</head>
+<body>
+    <div>
+        <div id="settings">
+            <p id="size-display"></p>
+            <select id="mode">
+                <option value="color">Color</option>
+                <option value="rainbow">Rainbow</option>
+                <option value="darken">Darken</option>
+                <option value="eraser">Eraser</option>
+            </select>
+            <input id="size-range" type="range" min="1" max="16" value="4">
+            <input id="color-picker" type="color" value="#000000"> 
+        </div>
+    </div>
+    <div id="container"></div>
+</body>
+</html>
