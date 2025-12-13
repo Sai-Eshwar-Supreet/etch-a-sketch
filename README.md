@@ -8,7 +8,7 @@ Users can draw on a dynamic grid using multiple paint modes, adjust grid density
 [View on GitHub Pages](https://sai-eshwar-supreet.github.io/etch-a-sketch/)
 
 ## Preview
-![Project Screenshot](./Assets/demo-images/etch-a-sketch-preview.png)
+![Project Screenshot](./Assets/demo-images/preview.png)
 
 ## Features
 - Dynamic grid generation
