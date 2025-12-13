@@ -40,6 +40,10 @@ body{
     border-image-width: 0;
 }
 
+#color-picker:disabled{
+    opacity: 0.25;
+}
+
 #color-picker:hover, #clear:hover{
     transform: scale(1.05);
 }
