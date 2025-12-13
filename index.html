@@ -8,18 +8,20 @@
     <script src="index.js" defer></script>
 </head>
 <body>
-    <div>
-        <div id="settings">
-            <p id="size-display"></p>
-            <select id="mode">
-                <option value="color">Color</option>
-                <option value="rainbow">Rainbow</option>
-                <option value="darken">Darken</option>
-                <option value="eraser">Eraser</option>
-            </select>
+    <div id="settings">
+        <input id="color-picker" type="color" value="#000000"> 
+        <div id="range-container">
             <input id="size-range" type="range" min="1" max="16" value="4">
-            <input id="color-picker" type="color" value="#000000"> 
+            <p id="size-display"></p>
+        </div> 
+        <div id="mode-select">
+            <button class="mode-button" data-mode="color">Color</button>
+            <button class="mode-button" data-mode="rainbow">Rainbow</button>
+            <button class="mode-button" data-mode="darken">Darken</button>
+            <button class="mode-button" data-mode="eraser">Eraser</button>
         </div>
+        <button id="clear">Clear</button>
+        <h1 id="header">Etch-A-Sketch</h1>
     </div>
     <div id="container"></div>
 </body>
